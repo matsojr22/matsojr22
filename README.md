@@ -22,15 +22,8 @@
 ## 🧠 About Me
 
 - Developmental neuroanatomist working on single-neuron projection mapping and circuit development.  
-- Build and maintain high-throughput analysis pipelines for MAPseq, viral tracing, and large-scale imaging.  
+- Build and maintain high-throughput analysis pipelines for neuroscience data analysis: MAPseq, viral tracing, and large-scale imaging, etc..  
 - Comfortable with broad wet-lab protocol engineering, quantitative analysis, and infrastructure.  
-
----
-
-## 📊 GitHub Overview
-
-*To keep this page stable and readable, no external stats badges are shown.  
-I focus instead on clear documentation of active projects.*
 
 ---
 
@@ -42,7 +35,7 @@ Some of the codebases I am currently using on manuscripts in writing/revision/pu
 
 **[`mapseq_processing_Jacobs`](https://github.com/matsojr22/mapseq_processing_Jacobs)**  
 End-to-end processing of MAPseq barcode NBCM count matrices and motif analysis.  
-Includes preprocessing, filtering, aggregation, and downstream projection-motif statistics.
+Includes preprocessing, filtering, aggregation, and downstream projection-motif statistics and plots for figure generation.
 
 **[`rabies_seq-v-co_analysis`](https://github.com/matsojr22/rabies_seq-v-co_analysis)**  
 Comparative analysis of rabies tracing datasets for a methods paper.
