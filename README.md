@@ -29,64 +29,43 @@
 
 ## 📊 GitHub Overview
 
-<div align="center">
-
-<!-- GitHub Readme Stats -->
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=matsojr22&show_icons=true&include_all_commits=true&count_private=true"
-    alt="Matt's GitHub stats"
-    height="165"
-  />
-</a>
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=matsojr22&layout=compact&hide_progress=false"
-    alt="Top languages"
-    height="165"
-  />
-</a>
-
-</div>
+*To keep this page stable and readable, no external stats badges are shown.  
+I focus instead on clear documentation of active projects.*
 
 ---
 
-## 🧬 Featured Repositories (with LOC badges)
+## 🧬 Featured Repositories
 
 Some of the codebases I am currently using on manuscripts in writing/revision/publication.
 
 ### MAPseq & Projection Analysis
 
-[**`mapseq_processing_Jacobs`**](https://github.com/matsojr22/mapseq_processing_Jacobs)  
-[![Lines of Code](https://tokei.rs/b1/github/matsojr22/mapseq_processing_Jacobs?category=code)](https://github.com/matsojr22/mapseq_processing_Jacobs)
+**[`mapseq_processing_Jacobs`](https://github.com/matsojr22/mapseq_processing_Jacobs)**  
+End-to-end processing of MAPseq barcode NBCM count matrices and motif analysis.  
+Includes preprocessing, filtering, aggregation, and downstream projection-motif statistics.
 
-- End-to-end processing of MAPseq barcode NBCM count matrices and motif analysis.  
-- Includes preprocessing, filtering, aggregation, and downstream projection-motif statistics.
+**[`rabies_seq-v-co_analysis`](https://github.com/matsojr22/rabies_seq-v-co_analysis)**  
+Comparative analysis of rabies tracing datasets for a methods paper.
 
-[**`rabies_seq-v-co_analysis`**](https://github.com/matsojr22/rabies_seq-v-co_analysis)  
-[![Lines of Code](https://tokei.rs/b1/github/matsojr22/rabies_seq-v-co_analysis?category=code)](https://github.com/matsojr22/rabies_seq-v-co_analysis)
-
-- Comparative analysis of rabies tracing methodologic datasets for a methods paper.  
+---
 
 ### Axon Development & Apoptosis
 
-[**`AxonDev-Apoptosis-Analysis-Jacobs`**](https://github.com/matsojr22/AxonDev-Apoptosis-Analysis-Jacobs)  
-[![Lines of Code](https://tokei.rs/b1/github/matsojr22/AxonDev-Apoptosis-Analysis-Jacobs?category=code)](https://github.com/matsojr22/AxonDev-Apoptosis-Analysis-Jacobs)
+**[`AxonDev-Apoptosis-Analysis-Jacobs`](https://github.com/matsojr22/AxonDev-Apoptosis-Analysis-Jacobs)**  
+Analysis code for developmental axon projections and apoptosis-related experiments.
 
-- Analysis code for developmental axon projections and apoptosis-related experiments.
+---
 
 ### Small Utilities
 
-[**`Small_Tools`**](https://github.com/matsojr22/Small_Tools)  
-[![Lines of Code](https://tokei.rs/b1/github/matsojr22/Small_Tools?category=code)](https://github.com/matsojr22/Small_Tools)
-
-- A grab-bag of small utilities and scripts that continue to grow out of everyday lab and analysis needs.  
+**[`Small_Tools`](https://github.com/matsojr22/Small_Tools)**  
+A growing set of utilities and scripts for lab and analysis workflows.
 
 ---
 
 ## 🛠️ What I Work With
 
-- **Languages:** Python, Bash, a bit of R when forced  
+- **Languages:** Python, Bash, a bit of R when absolutely necessary  
 - **Data / SciPy Stack:** NumPy, Pandas, SciPy, Matplotlib  
 - **Neuro / Imaging Ecosystem:** FIJI/ImageJ, large-volume microscopy workflows, assorted lab hardware scripts  
 - **Dev & Infra:** Git, GitHub, Linux, SSH, remote batch processing  
@@ -102,5 +81,5 @@ Some of the codebases I am currently using on manuscripts in writing/revision/pu
 
 ## 📫 Contact
 
-- GitHub: [@matsojr22](https://github.com/matsojr22)  
+- GitHub: [@matsojr22](https://github.com/matsojr22)
 
