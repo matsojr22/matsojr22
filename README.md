@@ -31,6 +31,13 @@
 
 Some of the codebases I am currently using on manuscripts in writing/revision/publication.
 
+### Mason Jar
+
+**[`Mason Jar`](https://github.com/matsojr22/masonjar)** <br/>
+Mouse Brain Section CCFv3 Alignment and Feature Analysis Suite forked from my earlier publication Bell Jar developed in conjunction with Alec Soronow.
+
+---
+
 ### MAPseq & Projection Analysis
 
 **[`mapseq_processing_Jacobs`](https://github.com/matsojr22/mapseq_processing_Jacobs)**  
@@ -67,9 +74,7 @@ A growing set of utilities and scripts for lab and analysis workflows.
 
 ## 🔭 Current Focus
 
-- Documenting and hardening MAPseq and rabies-based analysis pipelines for broader use.  
-- Cleaning up and open-sourcing tools from my thesis work so they are reproducible and reusable.  
-
+- Mason Jar Improvements
 ---
 
 ## 📫 Contact
